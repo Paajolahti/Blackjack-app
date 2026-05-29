@@ -23,13 +23,12 @@ background - goldenrod
  */
  
 button {
-    border: 0px;
-    background-color: goldenrod;
-    color:#016f32;
+    color: #016f32;
+    width: 150px;
+    background: goldenrod;
+    padding-top: 5px;
+    padding-bottom: 5px;
     font-weight: bold;
-    width:150px;
-    margin-left: 10px;
-    margin-right: 10px;
-    padding: 3px 22px 3px 22px;
-    border-radius: 5px;
+    border: none;
+    border-radius: 2px;
 }
